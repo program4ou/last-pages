@@ -1,0 +1,194 @@
+/* Fullscreen mobile menu */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  left: 100%;
+  width: 100%;
+  height: 100%;
+  background: #0a0a0a;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.5s ease-in-out;
+  z-index: 1050;
+  opacity: 0;
+}
+
+.mobile-menu.open {
+  left: 0;
+  opacity: 1;
+}
+
+/* Close button (top right) */
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.close-btn:hover {
+  transform: rotate(90deg);
+}
+
+/* Mobile nav links */
+.mobile-menu .nav-link {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.mobile-menu .nav-link:hover {
+  transform: scale(1.1);
+  color: #ccc !important;
+}
+.navbar-toggler-icon {
+  color: white !important;
+}
+/* ---------------------------------------------------------------- */
+/* Media Query for Mobile Devices (Breakpoint) */
+/* ---------------------------------------------------------------- */
+/* Styles applied when viewport width is 768px or less (Phones/Small devices) */
+@media (max-width: 768px) {
+  .responsive-card{
+    position: relative !important;
+
+     translate: none !important;
+  }
+    
+  .container {
+    height: 100%;
+  }
+  /* Stack columns vertically and center content */
+  .hero-row {
+    text-align: center !important;
+     height: 75%;
+  }
+
+  .hero-title {
+    font-size: 8vw;
+    line-height: 1.2;
+  }
+
+  .hero-subtitle {
+    font-size: 4.5vw;
+    line-height: 1.4;
+  }
+
+  .hero-img-col {
+    display: none;
+  }
+
+  /* This overrides Bootstrap's default md={6} behavior for smaller screens */
+  .hero-text-col {
+    flex: 0 0 100%; 
+    max-width: 100%;
+    width: 100%;
+    margin-bottom: 30px;
+  }
+.hero-two{
+  position: relative;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+.outlined-text-call{
+        text-align: center !important;
+}
+  .media {
+    transform: translate(-50%, -132%) ;
+  }
+   .media-2 {
+    transform: translate(-50%, -3%) ;
+  }
+  /* call to action page 3  */
+  .media-card {
+            padding: 5rem;
+  }
+   .hide-circle{
+    display: none !important;
+    
+ }
+}
+
+@media (max-width: 992px) {
+  .hero-section{
+    height: 80vh !important;
+  }
+  .hero-two {
+    padding: 40px 0;
+  }
+  .image-frame {
+    width: 72vw;
+    padding: 4% 2%;
+   margin-top: 30px;
+  }
+  .framed-image {
+    width: 62%;
+    max-width: 320px;
+  }
+  .hero-title {
+          font-size: clamp(1.8rem, 8.6vw, 8.4rem);
+  }
+  .image-frame::before {
+    border-radius: 28px;
+  }
+  .image-frame::after {
+    width: 46%;
+    height: 14%;
+    bottom: -8%;
+  }
+  /* Responsive  robo section*/
+  .equal-card {
+    max-width: 100%;
+    min-height: auto;
+  }
+
+  .card-wrapper {
+    width: 100%;
+  }
+
+  .outlined-text {
+    font-size: 1.6rem !important;
+  }
+
+  .card-text:last-child {
+    margin-bottom: 10px !important;
+  }
+  .col-auto img {
+    display: none;
+  }
+  .img-fluid {
+    margin-top: 0 !important;
+  }
+  /* section two  */
+  .image-frame::after {
+    content: "";
+    border: none !important;
+  }
+  .hide-circle{
+    display: none !important;
+    
+ }
+ .hide-circle{
+    display: none !important;
+    
+ }
+}
+@media ((min-width: 992px) and (max-width: 1555px)) {
+  .responsive-card{
+    gap: 150px;
+  }
+  
+}
+/* robo sec page 3 */
+@media (min-width: 768px) and (max-width: 992px) {
+  .media, .media-2 {
+    transform: translate(-50%, 0%) ;
+    
+  }
+
+}
